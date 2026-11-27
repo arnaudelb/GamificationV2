@@ -1,4 +1,4 @@
-const CACHE = 'gamification-v2';
+const CACHE = 'gamification-v3';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/never-give-up.png', './assets/icon-192.png', './assets/icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));

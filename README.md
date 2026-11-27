@@ -1,12 +1,11 @@
-# Gamification — prototype personnel
+# Gamification – version 3
 
-## Publication sur GitHub Pages
-Téléversez **le contenu de ce dossier** dans la racine du dépôt GitHub : `index.html`, `manifest.webmanifest`, `sw.js` et le dossier `assets`.
+Mise à jour de l'application web progressive.
 
-La page d'accueil utilise `assets/never-give-up.png`. Les icônes PWA requises pour Chrome Android sont dans `assets/icon-192.png` et `assets/icon-512.png`.
+Nouveautés :
+- écran de célébration lorsqu'une récompense est débloquée ;
+- page Stats avec série actuelle, record de série et compteurs des tâches bonus ;
+- Red Flags, tâches bonus et validation verrouillés hors de la plage 20 h – 11 h 15 ;
+- curseurs Red Flags neutres au repos, rouges pendant un glissement vers la gauche et verts vers la droite.
 
-Dans GitHub, activez Settings → Pages → Deploy from a branch → `main` → `/(root)`.
-
-Après remplacement des fichiers, rechargez le site sur le téléphone. Si l'ancienne version reste en cache, fermez Chrome puis rouvrez la page, ou effacez les données du site pour cette adresse.
-
-Les données de l'application sont conservées localement sur l'appareil et ne sont pas synchronisées. Exportez régulièrement une sauvegarde depuis Options.
+Les données locales existantes sont conservées. Les compteurs de tâches bonus sont initialisés à partir des journées validées déjà présentes dans l'historique lorsque les informations sont disponibles.
